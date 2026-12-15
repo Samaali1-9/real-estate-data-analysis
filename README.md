@@ -10,7 +10,10 @@ Data analysis of PropertyFinder Egypt real-estate listings.
 - Ziyad: `zeyad`
 - Mariam: `mariam`
 - Salma: `salma`
-
+- Ahmed: `ahmed`
+- moaz: `moaz`
+  
+  
 ## Where to work
 
 - The raw dataset, `archive_4.zip`, is on `main`. Download it from `main` if you need it for your notebook.
