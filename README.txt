@@ -1,0 +1,5 @@
+Member 4 — Moaz Yasser Mohamed | 931240364
+Input: revised clean_no_outliers.csv (Member 2). Sale listings only. Missing area is preserved in the CSV and represented by the unknown area category; numeric imputation uses training medians. No separate area_missing predictor. Replace ALL previous output files together. Log-target Linear Regression, predictions in EGP.
+Member 3: extract files into one folder, install requirements.txt, run evaluate_member3.py or integrate its code into 03_eda_evaluation.ipynb. Do not retrain. Test row_id is alignment only.
+Member 8: keep property_features.py and price_model.joblib together. Read model_metadata.json for raw input columns. area_sqm is square meters; rooms and amenities_count numeric. Use raw category strings (unknown permitted). Call model.predict on a pandas DataFrame, not encoded input. Use engineered_data.csv for sale dashboard, without using price-derived fields as predictors.
+Only load trusted model artifacts. Upstream full-dataset cleaning/outlier treatment limits claims of independent raw-data evaluation. Coordinate scope with team.
