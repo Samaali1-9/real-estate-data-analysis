@@ -1,0 +1,9 @@
+*.csv text eol=lf
+*.py text eol=lf
+*.ipynb text eol=lf
+*.json text eol=lf
+
+*.joblib binary
+*.zip binary
+*.png binary
+*.pdf binary

@@ -1,0 +1,38 @@
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+*.log
+.DS_Store
+Thumbs.db
+# Python Environment
+.venv/
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Testing Outputs
+testing/executed/
+testing/backup/
+.pytest_cache/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# System Files
+.DS_Store
+Thumbs.db
